@@ -1,0 +1,16 @@
+```
+# Executables
+*.exe
+
+# Build artifacts
+*.o
+*.obj
+*.out
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
